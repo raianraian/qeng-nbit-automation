@@ -1,5 +1,6 @@
 # nbit test export 
 # exports to excel
+# pre - requisites: pip install pandas and requests (if on windows)
 
 import requests # for auth requests
 import pandas as pd # for exporting to excel
@@ -11,7 +12,7 @@ email = 'enter email'
 api_token = 'enter api'
 
 
-auth = HTTPBasicAuth(EMAIL, API_TOKEN)
+auth = HTTPBasicAuth(email, api_token)
 headers = {"Accept": "application/json"}
 
 # project settings, raian populate as needed. version and cycle needed? 

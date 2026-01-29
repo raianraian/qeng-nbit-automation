@@ -21,6 +21,9 @@ Manual steps to extract Zephyr data:
 Expectations:
 - Automated script for the above steps (essential)
 - Code that can spit raw data files into a PDF appropriate for presenting (desirable)
-##############################
+
+CODE DEPENDENCIES/PRE-REQUISITES (IMPORTANT)
+- Use pip install requests pandas python-dateutil openpyxl before running 
+- If Field Names are re-named manually, code needs to be altered.
 
 
